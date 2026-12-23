@@ -1,0 +1,35 @@
+Task 2: Emotion Recognition from Speech
+Dataset: SYNTHETIC demo dataset (720 generated utterances, 6 emotions) - see README honesty note. RAVDESS not bundled due to size.
+
+Logistic Regression    Acc=0.8542 Prec(macro)=0.8550 Rec(macro)=0.8542 F1(macro)=0.8529
+Decision Tree          Acc=0.7292 Prec(macro)=0.7365 Rec(macro)=0.7292 F1(macro)=0.7263
+Random Forest          Acc=0.8472 Prec(macro)=0.8599 Rec(macro)=0.8472 F1(macro)=0.8484
+
+Best model by accuracy: Logistic Regression (0.8542)
+
+Classification report (best model):
+              precision    recall  f1-score   support
+
+     neutral       0.86      0.79      0.83        24
+        calm       0.68      0.62      0.65        24
+       happy       0.95      0.88      0.91        24
+         sad       0.75      0.88      0.81        24
+       angry       0.96      1.00      0.98        24
+        fear       0.92      0.96      0.94        24
+
+    accuracy                           0.85       144
+   macro avg       0.85      0.85      0.85       144
+weighted avg       0.85      0.85      0.85       144
+
+
+Top 10 features:
+spectral_centroid    0.0785
+dominant_freq        0.0672
+mfcc_mean_0          0.0602
+mfcc_std_3           0.0594
+mfcc_std_0           0.0581
+mfcc_mean_1          0.0526
+mfcc_std_1           0.0466
+mfcc_std_2           0.0429
+mfcc_mean_4          0.0412
+rms_energy           0.0348
