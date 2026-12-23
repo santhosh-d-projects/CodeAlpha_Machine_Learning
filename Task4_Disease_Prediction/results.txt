@@ -1,0 +1,20 @@
+Task 4: Disease Prediction from Medical Data
+Dataset: Breast Cancer Wisconsin Diagnostic (569 rows, 30 features)
+
+Logistic Regression    Acc=0.9649 Prec=0.9750 Rec=0.9286 F1=0.9512 ROC-AUC=0.9960
+Decision Tree          Acc=0.9211 Prec=0.9459 Rec=0.8333 F1=0.8861 ROC-AUC=0.9448
+Random Forest          Acc=0.9737 Prec=1.0000 Rec=0.9286 F1=0.9630 ROC-AUC=0.9944
+
+Best model by ROC-AUC: Logistic Regression (0.9960)
+
+Top 10 features:
+worst perimeter         0.1431
+worst area              0.1424
+worst concave points    0.1130
+mean concave points     0.0887
+worst radius            0.0826
+mean radius             0.0610
+mean perimeter          0.0529
+mean area               0.0438
+mean concavity          0.0398
+area error              0.0322
