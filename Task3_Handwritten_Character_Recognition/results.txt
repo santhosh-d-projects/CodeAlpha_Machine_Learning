@@ -1,0 +1,28 @@
+Task 3: Handwritten Character Recognition
+Dataset: sklearn Digits (1797 handwritten 8x8 digit images)
+
+Logistic Regression    Acc=0.9722 Prec(macro)=0.9721 Rec(macro)=0.9719 F1(macro)=0.9719
+Decision Tree          Acc=0.8250 Prec(macro)=0.8236 Rec(macro)=0.8242 F1(macro)=0.8230
+Random Forest          Acc=0.9694 Prec(macro)=0.9700 Rec(macro)=0.9691 F1(macro)=0.9689
+SVM (RBF)              Acc=0.9750 Prec(macro)=0.9760 Rec(macro)=0.9748 F1(macro)=0.9748
+
+Best model by accuracy: SVM (RBF) (0.9750)
+
+Classification report (best model):
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00        36
+           1       0.95      0.97      0.96        36
+           2       1.00      1.00      1.00        35
+           3       1.00      1.00      1.00        37
+           4       0.95      0.97      0.96        36
+           5       0.97      1.00      0.99        37
+           6       0.97      1.00      0.99        36
+           7       0.92      0.97      0.95        36
+           8       1.00      0.91      0.96        35
+           9       1.00      0.92      0.96        36
+
+    accuracy                           0.97       360
+   macro avg       0.98      0.97      0.97       360
+weighted avg       0.98      0.97      0.97       360
+
